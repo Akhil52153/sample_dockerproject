@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "1",
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "john@example.com",
+    "phone": "9999999901",
+    "address": "City1",
+    "date_of_birth": "1990-01-01",
+    "account_balance": 1001,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "2",
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "email": "jane@example.com",
+    "phone": "9999999902",
+    "address": "City2",
+    "date_of_birth": "1991-01-01",
+    "account_balance": 1002,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "3",
+    "first_name": "User3",
+    "last_name": "Test",
+    "email": "user3@example.com",
+    "phone": "9999999903",
+    "address": "City3",
+    "date_of_birth": "1992-01-01",
+    "account_balance": 1003,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "4",
+    "first_name": "User4",
+    "last_name": "Test",
+    "email": "user4@example.com",
+    "phone": "9999999904",
+    "address": "City4",
+    "date_of_birth": "1993-01-01",
+    "account_balance": 1004,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "5",
+    "first_name": "User5",
+    "last_name": "Test",
+    "email": "user5@example.com",
+    "phone": "9999999905",
+    "address": "City5",
+    "date_of_birth": "1994-01-01",
+    "account_balance": 1005,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "6",
+    "first_name": "User6",
+    "last_name": "Test",
+    "email": "user6@example.com",
+    "phone": "9999999906",
+    "address": "City6",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1006,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "7",
+    "first_name": "User7",
+    "last_name": "Test",
+    "email": "user7@example.com",
+    "phone": "9999999907",
+    "address": "City7",
+    "date_of_birth": "1996-01-01",
+    "account_balance": 1007,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "8",
+    "first_name": "User8",
+    "last_name": "Test",
+    "email": "user8@example.com",
+    "phone": "9999999908",
+    "address": "City8",
+    "date_of_birth": "1997-01-01",
+    "account_balance": 1008,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "9",
+    "first_name": "User9",
+    "last_name": "Test",
+    "email": "user9@example.com",
+    "phone": "9999999909",
+    "address": "City9",
+    "date_of_birth": "1998-01-01",
+    "account_balance": 1009,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "10",
+    "first_name": "User10",
+    "last_name": "Test",
+    "email": "user10@example.com",
+    "phone": "9999999910",
+    "address": "City10",
+    "date_of_birth": "1999-01-01",
+    "account_balance": 1010,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "11",
+    "first_name": "User11",
+    "last_name": "Test",
+    "email": "user11@example.com",
+    "phone": "9999999911",
+    "address": "City11",
+    "date_of_birth": "1990-01-01",
+    "account_balance": 1011,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "12",
+    "first_name": "User12",
+    "last_name": "Test",
+    "email": "user12@example.com",
+    "phone": "9999999912",
+    "address": "City12",
+    "date_of_birth": "1991-01-01",
+    "account_balance": 1012,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "13",
+    "first_name": "User13",
+    "last_name": "Test",
+    "email": "user13@example.com",
+    "phone": "9999999913",
+    "address": "City13",
+    "date_of_birth": "1992-01-01",
+    "account_balance": 1013,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "14",
+    "first_name": "User14",
+    "last_name": "Test",
+    "email": "user14@example.com",
+    "phone": "9999999914",
+    "address": "City14",
+    "date_of_birth": "1993-01-01",
+    "account_balance": 1014,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "15",
+    "first_name": "User15",
+    "last_name": "Test",
+    "email": "user15@example.com",
+    "phone": "9999999915",
+    "address": "City15",
+    "date_of_birth": "1994-01-01",
+    "account_balance": 1015,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "16",
+    "first_name": "User16",
+    "last_name": "Test",
+    "email": "user16@example.com",
+    "phone": "9999999916",
+    "address": "City16",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1016,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "17",
+    "first_name": "User17",
+    "last_name": "Test",
+    "email": "user17@example.com",
+    "phone": "9999999917",
+    "address": "City17",
+    "date_of_birth": "1996-01-01",
+    "account_balance": 1017,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "18",
+    "first_name": "User18",
+    "last_name": "Test",
+    "email": "user18@example.com",
+    "phone": "9999999918",
+    "address": "City18",
+    "date_of_birth": "1997-01-01",
+    "account_balance": 1018,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "19",
+    "first_name": "User19",
+    "last_name": "Test",
+    "email": "user19@example.com",
+    "phone": "9999999919",
+    "address": "City19",
+    "date_of_birth": "1998-01-01",
+    "account_balance": 1019,
+    "created_at": "2023-01-01T10:00:00"
+  },
+  {
+    "customer_id": "20",
+    "first_name": "User20",
+    "last_name": "Test",
+    "email": "user20@example.com",
+    "phone": "9999999920",
+    "address": "City20",
+    "date_of_birth": "1999-01-01",
+    "account_balance": 1020,
+    "created_at": "2023-01-01T10:00:00"
+  }
+]
